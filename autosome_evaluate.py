@@ -32,6 +32,7 @@ def measures(y,p):
 
 
 def pair_rank(p):
+    # Each donor precedes its own decoy. Compare only these neighbors and split ties.
     d=p[::2]-p[1::2]
     return np.mean((d>0)+.5*(d==0))
 
@@ -48,6 +49,8 @@ def predict(name):
 
 def learning(job):
     name,seed = job
+    # Shuffle whole pairs once per seed. Every larger prefix includes the smaller
+    # samples and preserves class balance across all three classifiers.
     pairs = np.random.default_rng(seed).permutation(NS//2)
     order = np.column_stack((2*pairs,2*pairs+1)).ravel()
     train = features(name,RAW,order[:max(SIZES)])
@@ -71,6 +74,7 @@ def resample(name):
     p = PROB[name]
     y = Y[NV:]
     # Reuse tested tie-aware weighted code in small chunks to bound RAM.
+    # Indexing by GROUP gives every row in a resampled group the same multiplicity.
     samples = np.vstack([bootstrap_metrics(y,p,p>.5,c[:,GROUP]) for c in np.split(COUNTS,100)])
     unit = bootstrap_metrics(y,p,p>.5,np.ones((1,len(y))))[0]
     np.testing.assert_allclose(unit,scores(y,p,p>.5),atol=1e-12,rtol=0)
@@ -83,10 +87,13 @@ def intervals(root,comparisons,points):
         samples = dict(zip(names,pool.map(resample,names)))
     records = []
     for a,b in comparisons+[(n,None) for n in names]:
+        # The same draw indexes both classifiers. Subtract within each draw before
+        # taking percentiles so the interval preserves their shared test-set variation.
         diff = samples[a]-samples[b] if b else samples[a]
         for i,key in enumerate(METRICS):
             val = points[a][key]-(points[b][key] if b else 0)
             lo,hi = np.quantile(diff[:,i],[.025,.975])
+            # Divide each tail by the three planned AUROC contrasts, even if two coincide.
             adj = np.quantile(diff[:,i],[.025/3,1-.025/3]) if b and i==1 else ("","")
             records.append(dict(name=a,minus=b or "",metric=key,value=val,low=lo,high=hi,
                                 simultaneous_low=adj[0],simultaneous_high=adj[1]))

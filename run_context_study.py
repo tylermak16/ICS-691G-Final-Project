@@ -75,6 +75,8 @@ def cluster_weights(rows, draws, seed):
 def bootstrap_metrics(y, probabilities, predicted, weights):
     """Weighted accuracy, trapezoidal ROC AUC, and non-interpolated AP with exact ties."""
     order = np.argsort(-probabilities, kind="stable")
+    # A threshold includes all tied scores together. Pool them before accumulating
+    # counts so the original donor-first row order cannot break ties.
     starts = np.r_[0, np.flatnonzero(np.diff(probabilities[order])) + 1]
     ordered_weights = weights[:, order]
     positive = np.add.reduceat(ordered_weights * y[order], starts, axis=1)
@@ -84,6 +86,8 @@ def bootstrap_metrics(y, probabilities, predicted, weights):
     precision = np.divide(tp, tp + fp, out=np.zeros_like(tp, dtype=float), where=(tp + fp) != 0)
     previous_tp = tp - positive
     accuracy = (weights * (predicted == y)).sum(axis=1) / weights.sum(axis=1)
+    # A negative ranks below all previous positives and ties the positives in its bin.
+    # Averaging the two cumulative counts gives each tie half credit.
     auroc = (negative * (tp + previous_tp)).sum(axis=1) / (2 * tp[:, -1] * fp[:, -1])
     ap = (positive * precision).sum(axis=1) / tp[:, -1]
     return np.column_stack((accuracy, auroc, ap))

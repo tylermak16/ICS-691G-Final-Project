@@ -20,7 +20,9 @@ Expect eight passing coordinate and sampling tests. The table check uses only th
 | Frozen layer 1, 202 bases | 0.9742 |
 | Position-specific one-hot, 202 bases | 0.9684 |
 
-Both used 120,000 training rows and 20,000 validation rows. The 60,000 test examples come from chromosomes 1, 3, 5, 7 and 9. The test chromosomes were held out from supervised fitting and selection. The model may have encountered reference sequences in pretraining. These results concern a balanced matched task.
+The one-hot baseline scores a sequence much like a position weight matrix. Each position contributes one score for the observed nucleotide. Logistic regression learns those scores from labeled donors and decoys, then adds an intercept to their sum to obtain the log odds. This additive model cannot directly capture interactions between positions.
+
+Both classifiers used 120,000 training rows and 20,000 validation rows. The 60,000 test examples come from chromosomes 1, 3, 5, 7 and 9. The test chromosomes were held out from supervised fitting and selection. The model may have encountered reference sequences in pretraining. These results concern a balanced matched task.
 
 [Metrics](results/autosomes/metrics.csv) · [Paired intervals](results/autosomes/intervals.csv) · [Training repetitions](results/autosomes/repeated.csv) · [Split audit](results/autosomes/audit.json)
 
@@ -50,7 +52,7 @@ python3 -m venv "$view/plot-env"
 "$view/plot-env/bin/python" -m pip install numpy==1.26.4 matplotlib==3.9.4
 python3 -B check_results.py
 cp results/autosomes/{validation.json,metrics.csv,repeated.csv,intervals.csv,depth_bands.csv} "$view/"
-python -B plot_autosomes.py "$view"
+"$view/plot-env/bin/python" -B plot_autosomes.py "$view"
 echo "$view"
 ~~~
 
