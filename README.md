@@ -1,6 +1,6 @@
 # Linear probing of splice-donor information in Caduceus-Ph
 
-ICS 691G Â· Computational Genomics Â· Tyler Mak
+ICS 691G · Computational Genomics · Tyler Mak
 
 Can a linear classifier distinguish annotated GT donors from unannotated GT sites in the same introns using the frozen representation at the central G? The final study uses 200,000 sequences from 22 human autosomes. The chromosome 21 studies are historical experiments.
 
@@ -22,7 +22,7 @@ Expect eight passing coordinate and sampling tests. The table check uses only th
 
 Both used 120,000 training rows and 20,000 validation rows. The 60,000 test examples come from chromosomes 1, 3, 5, 7 and 9. The test chromosomes were held out from supervised fitting and selection. The model may have encountered reference sequences in pretraining. These results concern a balanced matched task.
 
-[Metrics](results/autosomes/metrics.csv) Â· [Paired intervals](results/autosomes/intervals.csv) Â· [Training repetitions](results/autosomes/repeated.csv) Â· [Split audit](results/autosomes/audit.json)
+[Metrics](results/autosomes/metrics.csv) · [Paired intervals](results/autosomes/intervals.csv) · [Training repetitions](results/autosomes/repeated.csv) · [Split audit](results/autosomes/audit.json)
 
 ![AUROC by layer and context](results/autosomes/depth_context.png)
 
