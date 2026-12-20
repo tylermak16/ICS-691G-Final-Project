@@ -1,0 +1,37 @@
+{
+  "dataset_sha256": "39bccc33f623644803e017011159af9834375505627eb70aecc5fd622da77538",
+  "original_radius": 100,
+  "baseline_radii": [
+    0,
+    4,
+    8,
+    16,
+    32,
+    100
+  ],
+  "probe_radii": [
+    4,
+    8,
+    16,
+    32,
+    100
+  ],
+  "seed": 42,
+  "batch_size": 32,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261209,
+  "reserve_pairs": 100,
+  "reserve_seed": 20261210,
+  "logistic_regression": {
+    "C": 1,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "random_state": 42,
+    "scaling": "StandardScaler fit on training rows only"
+  },
+  "controls": [
+    "upstream and downstream GC fractions at radius 100",
+    "one-hot flanks at radius 100 with central radius 8 removed"
+  ],
+  "evaluation": "All configurations use the unchanged pilot split. Report the entire grid and paired baseline differences descriptively. Reserve 100 gene- and window-disjoint pairs without evaluating or using them in model selection."
+}

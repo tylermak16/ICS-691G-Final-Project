@@ -1,0 +1,114 @@
+{
+  "seed": 42,
+  "model": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+  "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+  "baseline": {
+    "accuracy": 0.745,
+    "auroc": 0.8569,
+    "average_precision": 0.8502007897317736
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "accuracy": 0.5,
+      "auroc": 0.5,
+      "average_precision": 0.5
+    },
+    {
+      "layer": 1,
+      "accuracy": 0.895,
+      "auroc": 0.9697000000000001,
+      "average_precision": 0.9733233396420331
+    },
+    {
+      "layer": 2,
+      "accuracy": 0.855,
+      "auroc": 0.9420999999999999,
+      "average_precision": 0.9355584293006087
+    },
+    {
+      "layer": 3,
+      "accuracy": 0.785,
+      "auroc": 0.8919999999999999,
+      "average_precision": 0.893121503625625
+    },
+    {
+      "layer": 4,
+      "accuracy": 0.765,
+      "auroc": 0.8513999999999999,
+      "average_precision": 0.8155650072172913
+    },
+    {
+      "layer": 5,
+      "accuracy": 0.745,
+      "auroc": 0.8130000000000001,
+      "average_precision": 0.811068747109863
+    },
+    {
+      "layer": 6,
+      "accuracy": 0.77,
+      "auroc": 0.8412,
+      "average_precision": 0.8086127961718226
+    },
+    {
+      "layer": 7,
+      "accuracy": 0.7,
+      "auroc": 0.7664,
+      "average_precision": 0.7309351722674051
+    },
+    {
+      "layer": 8,
+      "accuracy": 0.725,
+      "auroc": 0.7575999999999999,
+      "average_precision": 0.6988995116472058
+    },
+    {
+      "layer": 9,
+      "accuracy": 0.735,
+      "auroc": 0.7551,
+      "average_precision": 0.6844670808592563
+    },
+    {
+      "layer": 10,
+      "accuracy": 0.64,
+      "auroc": 0.738,
+      "average_precision": 0.7200790906087051
+    },
+    {
+      "layer": 11,
+      "accuracy": 0.735,
+      "auroc": 0.8304999999999999,
+      "average_precision": 0.8316191009999798
+    },
+    {
+      "layer": 12,
+      "accuracy": 0.72,
+      "auroc": 0.7725,
+      "average_precision": 0.7430924564858091
+    },
+    {
+      "layer": 13,
+      "accuracy": 0.77,
+      "auroc": 0.8527999999999999,
+      "average_precision": 0.8060372644666134
+    },
+    {
+      "layer": 14,
+      "accuracy": 0.8,
+      "auroc": 0.8356,
+      "average_precision": 0.8163082422981871
+    },
+    {
+      "layer": 15,
+      "accuracy": 0.815,
+      "auroc": 0.9112,
+      "average_precision": 0.9132468165604847
+    },
+    {
+      "layer": 16,
+      "accuracy": 0.815,
+      "auroc": 0.8851,
+      "average_precision": 0.8833597744626553
+    }
+  ]
+}

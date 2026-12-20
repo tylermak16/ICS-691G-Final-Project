@@ -1,0 +1,7 @@
+# Autosomal experiment design before test evaluation
+
+Sample 100,000 matched pairs from GENCODE v50 and GRCh38 with the historical rules. Train on 15 autosomes (4,000 pairs each), validate on 11 and 17 (5,000 each), and test on 1, 3, 5, 7, 9 (6,000 each). Remove entire pairs for full-window or reverse-complement duplicates. Redistribute any shortage within the partition. Use fixed seed 691000 plus chromosome. No chr21 test data in the new evaluation.
+
+For one-hot radii 0,4,8,16,32,100 and all 17 first-G readouts at 4,8,16,32,100, choose C from .001,.01,.1,1,10,100 by validation AUROC (first in ties). Scale from training only. Select one overall configuration per family using validation only. Keep fits on training only. Primary paired test AUROC contrasts are selected probe minus selected one-hot and full layer 1 minus full and short (4) one-hot. Report accuracy and AP, pointwise paired 95% test cluster intervals (2,000 shared draws) and Bonferroni intervals for three primary AUROCs. Treat full grid as descriptive.
+
+Secondary analyses: GC, outside radius 8, recurrent short crops, same local core within pairs (last exon base, GT and next intron base), paired ranking, BED training overlap and per-chromosome results. Use fixed validation choices at smaller training sizes for layer 1 full, short and full one-hot. Shuffle training pairs ten times and take nested 800, 2000, 4000, 8000, 16000, 32000, 64000 row subsets. Report training variability separately. No tuning on test.

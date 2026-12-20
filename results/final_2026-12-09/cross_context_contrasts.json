@@ -1,0 +1,24 @@
+{
+  "note": "Exploratory cross-context comparisons on the reused pilot test split. Paired group-bootstrap percentile 95% intervals; fixed fitted models.",
+  "caduceus_r100_layer1_minus_caduceus_r4_layer1": {
+    "delta_auroc": 0.009700000000000153,
+    "paired_pointwise_95_ci": [
+      -0.00761448093620993,
+      0.02828086983693648
+    ]
+  },
+  "caduceus_r100_layer1_minus_one_hot_r4": {
+    "delta_auroc": 0.008800000000000141,
+    "paired_pointwise_95_ci": [
+      -0.01257482022314359,
+      0.03103784066119342
+    ]
+  },
+  "caduceus_r4_layer8_minus_caduceus_r100_layer8": {
+    "delta_auroc": 0.18010000000000004,
+    "paired_pointwise_95_ci": [
+      0.10399437328174052,
+      0.2565475340205069
+    ]
+  }
+}

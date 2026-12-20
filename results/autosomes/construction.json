@@ -1,0 +1,363 @@
+{
+  "sha256": "6092d5247fb94bdbd2e0ad21c236f8f86ace4e11946322ba0a9caebe6df1a3be",
+  "genes": 31360,
+  "examples": {
+    "chr2": 8000,
+    "chr4": 8000,
+    "chr6": 8000,
+    "chr8": 8000,
+    "chr10": 8000,
+    "chr12": 8000,
+    "chr13": 8000,
+    "chr14": 8000,
+    "chr15": 8000,
+    "chr16": 8000,
+    "chr18": 8000,
+    "chr19": 8000,
+    "chr20": 8000,
+    "chr21": 8000,
+    "chr22": 8000,
+    "chr11": 10000,
+    "chr17": 10000,
+    "chr1": 12000,
+    "chr3": 12000,
+    "chr5": 12000,
+    "chr7": 12000,
+    "chr9": 12000
+  },
+  "pools": {
+    "2": {
+      "annotated_donors_considered": 5687,
+      "annotated_donors_available": 33555,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 175,
+        "no_eligible_same_intron_decoy": 2,
+        "duplicate_donor_sequence": 10
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 196,
+        "reused_decoy_position": 3
+      },
+      "pairs": 5500,
+      "genes": 2052
+    },
+    "4": {
+      "annotated_donors_considered": 5646,
+      "annotated_donors_available": 18467,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 146
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 147,
+        "reused_decoy_position": 8
+      },
+      "pairs": 5500,
+      "genes": 1649
+    },
+    "6": {
+      "annotated_donors_considered": 5643,
+      "annotated_donors_available": 21999,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 133,
+        "no_eligible_same_intron_decoy": 3,
+        "duplicate_donor_sequence": 7
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 233,
+        "reused_decoy_position": 9,
+        "duplicate_decoy_sequence": 1
+      },
+      "pairs": 5500,
+      "genes": 1807
+    },
+    "8": {
+      "annotated_donors_considered": 5696,
+      "annotated_donors_available": 16879,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 181,
+        "duplicate_donor_sequence": 13,
+        "no_eligible_same_intron_decoy": 2
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 213,
+        "reused_decoy_position": 14
+      },
+      "pairs": 5500,
+      "genes": 1526
+    },
+    "10": {
+      "annotated_donors_considered": 5675,
+      "annotated_donors_available": 18020,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 157,
+        "duplicate_donor_sequence": 16,
+        "no_eligible_same_intron_decoy": 2
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 188,
+        "reused_decoy_position": 14
+      },
+      "pairs": 5500,
+      "genes": 1559
+    },
+    "12": {
+      "annotated_donors_considered": 5696,
+      "annotated_donors_available": 23119,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 192,
+        "no_eligible_same_intron_decoy": 4
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 225,
+        "reused_decoy_position": 18
+      },
+      "pairs": 5500,
+      "genes": 1666
+    },
+    "13": {
+      "annotated_donors_considered": 5685,
+      "annotated_donors_available": 9135,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 181,
+        "duplicate_donor_sequence": 4
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 168,
+        "reused_decoy_position": 22
+      },
+      "pairs": 5500,
+      "genes": 1130
+    },
+    "14": {
+      "annotated_donors_considered": 5706,
+      "annotated_donors_available": 13683,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 189,
+        "no_eligible_same_intron_decoy": 6,
+        "duplicate_donor_sequence": 11
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 263,
+        "reused_decoy_position": 17,
+        "duplicate_decoy_sequence": 2
+      },
+      "pairs": 5500,
+      "genes": 1252
+    },
+    "15": {
+      "annotated_donors_considered": 5741,
+      "annotated_donors_available": 16024,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 166,
+        "duplicate_donor_sequence": 75
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 204,
+        "reused_decoy_position": 12
+      },
+      "pairs": 5500,
+      "genes": 1332
+    },
+    "16": {
+      "annotated_donors_considered": 5765,
+      "annotated_donors_available": 18147,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 177,
+        "no_eligible_same_intron_decoy": 9,
+        "duplicate_donor_sequence": 79
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 316,
+        "reused_decoy_position": 34,
+        "duplicate_decoy_sequence": 4
+      },
+      "pairs": 5500,
+      "genes": 1548
+    },
+    "18": {
+      "annotated_donors_considered": 5685,
+      "annotated_donors_available": 8057,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 183,
+        "no_eligible_same_intron_decoy": 2
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 122,
+        "reused_decoy_position": 13
+      },
+      "pairs": 5500,
+      "genes": 967
+    },
+    "19": {
+      "annotated_donors_considered": 5740,
+      "annotated_donors_available": 21391,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 228,
+        "no_eligible_same_intron_decoy": 11,
+        "duplicate_donor_sequence": 1
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 368,
+        "reused_decoy_position": 16
+      },
+      "pairs": 5500,
+      "genes": 1763
+    },
+    "20": {
+      "annotated_donors_considered": 5672,
+      "annotated_donors_available": 10524,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 163,
+        "duplicate_donor_sequence": 3,
+        "no_eligible_same_intron_decoy": 6
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 224,
+        "reused_decoy_position": 30
+      },
+      "pairs": 5500,
+      "genes": 1175
+    },
+    "21": {
+      "annotated_donors_considered": 5469,
+      "annotated_donors_available": 5469,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 211,
+        "duplicate_donor_sequence": 211,
+        "no_eligible_same_intron_decoy": 2
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 170,
+        "reused_decoy_position": 29,
+        "duplicate_decoy_sequence": 2
+      },
+      "pairs": 5045,
+      "genes": 720
+    },
+    "22": {
+      "annotated_donors_considered": 5807,
+      "annotated_donors_available": 9356,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 250,
+        "duplicate_donor_sequence": 51,
+        "no_eligible_same_intron_decoy": 6
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 262,
+        "reused_decoy_position": 44,
+        "duplicate_decoy_sequence": 4
+      },
+      "pairs": 5500,
+      "genes": 1023
+    },
+    "11": {
+      "annotated_donors_considered": 6710,
+      "annotated_donors_available": 22752,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 197,
+        "no_eligible_same_intron_decoy": 7,
+        "duplicate_donor_sequence": 6
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 308,
+        "reused_decoy_position": 20
+      },
+      "pairs": 6500,
+      "genes": 1884
+    },
+    "17": {
+      "annotated_donors_considered": 6768,
+      "annotated_donors_available": 22889,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 222,
+        "no_eligible_same_intron_decoy": 8,
+        "duplicate_donor_sequence": 37,
+        "donor_ambiguous_bases": 1
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 360,
+        "reused_decoy_position": 26
+      },
+      "pairs": 6500,
+      "genes": 1781
+    },
+    "1": {
+      "annotated_donors_considered": 7775,
+      "annotated_donors_available": 41983,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 219,
+        "duplicate_donor_sequence": 46,
+        "no_eligible_same_intron_decoy": 10
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 321,
+        "reused_decoy_position": 12,
+        "duplicate_decoy_sequence": 1
+      },
+      "pairs": 7500,
+      "genes": 2767
+    },
+    "3": {
+      "annotated_donors_considered": 7719,
+      "annotated_donors_available": 25503,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 213,
+        "no_eligible_same_intron_decoy": 5,
+        "duplicate_donor_sequence": 1
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 286,
+        "reused_decoy_position": 17
+      },
+      "pairs": 7500,
+      "genes": 1947
+    },
+    "5": {
+      "annotated_donors_considered": 7769,
+      "annotated_donors_available": 20376,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 225,
+        "duplicate_donor_sequence": 44
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 230,
+        "reused_decoy_position": 18,
+        "duplicate_decoy_sequence": 1
+      },
+      "pairs": 7500,
+      "genes": 1854
+    },
+    "7": {
+      "annotated_donors_considered": 7786,
+      "annotated_donors_available": 21305,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 226,
+        "duplicate_donor_sequence": 55,
+        "no_eligible_same_intron_decoy": 5
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 285,
+        "reused_decoy_position": 16,
+        "duplicate_decoy_sequence": 1
+      },
+      "pairs": 7500,
+      "genes": 1891
+    },
+    "9": {
+      "annotated_donors_considered": 7865,
+      "annotated_donors_available": 18000,
+      "discarded_donors": {
+        "non_gt_annotated_donor": 257,
+        "no_eligible_same_intron_decoy": 5,
+        "duplicate_donor_sequence": 103
+      },
+      "rejected_decoy_candidates": {
+        "annotated_donor_across_transcripts": 296,
+        "reused_decoy_position": 22,
+        "duplicate_decoy_sequence": 3
+      },
+      "pairs": 7500,
+      "genes": 1656
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "protocol": "One fixed pilot-selected contrast before scoring the untouched reserve",
+  "pilot_sha256": "39bccc33f623644803e017011159af9834375505627eb70aecc5fd622da77538",
+  "reserve_sha256": "158c96cd2abf0e6493e496ddcd957ad77287cb7cb6d38973a5b3f74ddd85b617",
+  "training_examples": 800,
+  "reserve_examples": 200,
+  "reserve_genes": 90,
+  "bootstrap_groups": 90,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261209,
+  "one_hot_radius4": {
+    "accuracy": {
+      "value": 0.9,
+      "ci95": [
+        0.8535204991087344,
+        0.9433014005057382
+      ]
+    },
+    "auroc": {
+      "value": 0.965,
+      "ci95": [
+        0.9385753836996367,
+        0.9864203136839957
+      ]
+    },
+    "average_precision": {
+      "value": 0.9682554622668836,
+      "ci95": [
+        0.9444977466087613,
+        0.9880518541932385
+      ]
+    }
+  },
+  "caduceus_layer1_radius100": {
+    "accuracy": {
+      "value": 0.895,
+      "ci95": [
+        0.8529411764705882,
+        0.9361702127659575
+      ]
+    },
+    "auroc": {
+      "value": 0.9609,
+      "ci95": [
+        0.9316921322484288,
+        0.9831658585858586
+      ]
+    },
+    "average_precision": {
+      "value": 0.9645003511439626,
+      "ci95": [
+        0.939587429405393,
+        0.9841363455036242
+      ]
+    }
+  },
+  "paired_probe_minus_baseline": {
+    "accuracy": {
+      "value": -0.0050000000000000044,
+      "ci95": [
+        -0.05140548222372103,
+        0.040000000000000036
+      ]
+    },
+    "auroc": {
+      "value": -0.0040999999999999925,
+      "ci95": [
+        -0.02908493273964396,
+        0.019695723076183762
+      ]
+    },
+    "average_precision": {
+      "value": -0.00375511112292104,
+      "ci95": [
+        -0.025917646420036956,
+        0.01706875967443738
+      ]
+    }
+  },
+  "same_exact_short_crop_in_training": 25,
+  "layer_check": {
+    "hook_verified": true,
+    "embedding_and_mixer_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "final_state_index": 16,
+    "sample_tensor_shape": [
+      32,
+      202,
+      256
+    ],
+    "dtype": "torch.float32",
+    "device": "cuda:0"
+  },
+  "loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_memory": {
+    "peak_allocated_bytes": 375184896,
+    "peak_reserved_bytes": 570425344
+  },
+  "wall_seconds": 9.145185749999996
+}

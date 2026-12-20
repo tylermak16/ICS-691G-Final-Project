@@ -1,0 +1,41 @@
+{
+  "annotated_donors_considered": 5416,
+  "annotated_donors_available": 5469,
+  "discarded_donors": {
+    "non_gt_annotated_donor": 208,
+    "duplicate_donor_sequence": 206,
+    "no_eligible_same_intron_decoy": 2
+  },
+  "rejected_decoy_candidates": {
+    "annotated_donor_across_transcripts": 152,
+    "reused_decoy_position": 37,
+    "ambiguous_bases": 1
+  },
+  "pairs": 5000,
+  "split_class_counts": {
+    "train": {
+      "0": 4000,
+      "1": 4000
+    },
+    "test": {
+      "0": 1000,
+      "1": 1000
+    }
+  },
+  "genes": 720,
+  "dataset_sha256": "2826deaf6a72391a5d7fcb6a724a09b13e7e2146cd80ae7466209a01b532199b",
+  "seed": 20261213,
+  "groups": 609,
+  "input_files": {
+    "fasta": {
+      "file": "chr21.fa.gz",
+      "bytes": 12709705,
+      "sha256": "c979ca1e5065c2521a50773473e0d0cc018fd6f3e9bb3aa90493fe7b45d57d1b"
+    },
+    "gtf": {
+      "file": "gencode.v50.primary_assembly.annotation.gtf.gz",
+      "bytes": 124650284,
+      "sha256": "89bbad69a8c89fee5fadec0a2f14a098752d27a4ef7f24e4de9bac681e1b18f4"
+    }
+  }
+}

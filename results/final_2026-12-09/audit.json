@@ -1,0 +1,93 @@
+{
+  "checks_passed": true,
+  "dataset_sha256": "39bccc33f623644803e017011159af9834375505627eb70aecc5fd622da77538",
+  "original_dataset_sha256": "39bccc33f623644803e017011159af9834375505627eb70aecc5fd622da77538",
+  "reference_sha256": {
+    "fasta": "c979ca1e5065c2521a50773473e0d0cc018fd6f3e9bb3aa90493fe7b45d57d1b",
+    "gtf": "89bbad69a8c89fee5fadec0a2f14a098752d27a4ef7f24e4de9bac681e1b18f4"
+  },
+  "gtf_counts": {
+    "records": 11254876,
+    "chr21_exon_records": 60662,
+    "chr21_transcripts": 8380,
+    "chr21_intron_records": 52282
+  },
+  "pairs": 500,
+  "split_class_counts": {
+    "train": {
+      "0": 400,
+      "1": 400
+    },
+    "test": {
+      "0": 100,
+      "1": 100
+    }
+  },
+  "genes": 271,
+  "genes_by_split": {
+    "train": 216,
+    "test": 55
+  },
+  "strand_counts": {
+    "test/1/-": 65,
+    "test/0/-": 65,
+    "train/1/+": 223,
+    "train/0/+": 223,
+    "train/1/-": 177,
+    "train/0/-": 177,
+    "test/1/+": 35,
+    "test/0/+": 35
+  },
+  "decoys": 500,
+  "decoys_with_entire_upstream_flank_in_parent_intron": {
+    "4": 498,
+    "8": 486,
+    "16": 481,
+    "32": 468,
+    "100": 423
+  },
+  "decoy_distance_from_parent_donor_bases": {
+    "min": 2,
+    "max": 89189
+  },
+  "published_pretraining_bed": {
+    "sha256": "42a81b3240ad9e7868053101f166b71f1da8db6c757abb8bb407b9d7cb2024c2",
+    "chr21_train_intervals": 480,
+    "counts": {
+      "train": {
+        "1": {
+          "examples": 400,
+          "fully_contained_in_one_bed_interval": 331,
+          "any_overlap_with_bed_interval": 331
+        },
+        "0": {
+          "examples": 400,
+          "fully_contained_in_one_bed_interval": 330,
+          "any_overlap_with_bed_interval": 330
+        }
+      },
+      "test": {
+        "1": {
+          "examples": 100,
+          "fully_contained_in_one_bed_interval": 84,
+          "any_overlap_with_bed_interval": 84
+        },
+        "0": {
+          "examples": 100,
+          "fully_contained_in_one_bed_interval": 84,
+          "any_overlap_with_bed_interval": 84
+        }
+      }
+    }
+  },
+  "reserved": {
+    "path": "data/held_out/chr21_independent.tsv",
+    "examples": 200,
+    "pairs": 100,
+    "genes": 90,
+    "seed": 20261210,
+    "sha256": "158c96cd2abf0e6493e496ddcd957ad77287cb7cb6d38973a5b3f74ddd85b617",
+    "evaluated": false,
+    "no_shared_genes_sequences_or_overlapping_windows_with_pilot": true
+  }
+}

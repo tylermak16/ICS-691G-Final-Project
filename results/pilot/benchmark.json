@@ -1,0 +1,76 @@
+{
+  "input_files": {
+    "fasta": {
+      "file": "chr21.fa.gz",
+      "bytes": 12709705,
+      "sha256": "c979ca1e5065c2521a50773473e0d0cc018fd6f3e9bb3aa90493fe7b45d57d1b"
+    },
+    "gtf": {
+      "file": "gencode.v50.primary_assembly.annotation.gtf.gz",
+      "bytes": 124650284,
+      "sha256": "89bbad69a8c89fee5fadec0a2f14a098752d27a4ef7f24e4de9bac681e1b18f4"
+    }
+  },
+  "examples": 1000,
+  "bases_per_example": 202,
+  "total_input_bases": 202000,
+  "train_examples": 800,
+  "test_examples": 200,
+  "seed": 42,
+  "batch_size": 32,
+  "embedding_shape": [
+    17,
+    1000,
+    256
+  ],
+  "embedding_array_bytes": 17408000,
+  "dataset": {
+    "annotated_donors_considered": 524,
+    "annotated_donors_available": 5469,
+    "discarded_donors": {
+      "non_gt_annotated_donor": 19,
+      "duplicate_donor_sequence": 5
+    },
+    "rejected_decoy_candidates": {
+      "annotated_donor_across_transcripts": 7
+    },
+    "pairs": 500,
+    "split_class_counts": {
+      "train": {
+        "0": 400,
+        "1": 400
+      },
+      "test": {
+        "0": 100,
+        "1": 100
+      }
+    },
+    "genes": 271,
+    "gtf_counts": {
+      "records": 11254876,
+      "chr21_exon_records": 60662,
+      "chr21_transcripts": 8380,
+      "chr21_intron_records": 52282
+    },
+    "gene_overlap_components": 268,
+    "dataset_sha256": "39bccc33f623644803e017011159af9834375505627eb70aecc5fd622da77538"
+  },
+  "runtime_seconds": {
+    "imports_and_setup": 11.772904375000508,
+    "dataset_build_and_validation": 95.80381219099945,
+    "model_load": 4.918335420999938,
+    "all_layer_embedding_extraction": 4.335584911001206,
+    "baseline_and_probe_fit_evaluation": 0.38628061400049774,
+    "plot_and_result_writes": 0.3464826540002832,
+    "total": 117.56341248399985
+  },
+  "peak_process_rss_bytes": 883679232,
+  "peak_gpu_memory": {
+    "peak_allocated_bytes": 375184896,
+    "peak_reserved_bytes": 570425344
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "python": "3.10.20",
+  "pytorch": "2.2.0+cu118",
+  "cuda_runtime": "11.8"
+}

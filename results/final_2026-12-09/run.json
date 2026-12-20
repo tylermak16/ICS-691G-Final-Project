@@ -1,0 +1,268 @@
+{
+  "dataset_sha256": "39bccc33f623644803e017011159af9834375505627eb70aecc5fd622da77538",
+  "checkpoint_metrics_sha256": "d24bc33fb790ed95a2e5b87f1da74685644d98dfbfa57036920dcc380eb170bc",
+  "train_examples": 800,
+  "test_examples": 200,
+  "test_genes": 55,
+  "test_gene_overlap_clusters": 54,
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261209,
+    "interval": "pointwise percentile 95%; resample whole test gene/overlap groups; fixed fitted models"
+  },
+  "duplicate_crops": {
+    "0": {
+      "test_rows_with_exact_crop_in_training": 200,
+      "matched_test_pairs_affected": 100,
+      "test_rows_remaining_after_excluding_entire_affected_pairs": 0,
+      "distinct_test_crops": 1
+    },
+    "4": {
+      "test_rows_with_exact_crop_in_training": 15,
+      "matched_test_pairs_affected": 15,
+      "test_rows_remaining_after_excluding_entire_affected_pairs": 170,
+      "distinct_test_crops": 196
+    },
+    "8": {
+      "test_rows_with_exact_crop_in_training": 0,
+      "matched_test_pairs_affected": 0,
+      "test_rows_remaining_after_excluding_entire_affected_pairs": 200,
+      "distinct_test_crops": 200
+    },
+    "16": {
+      "test_rows_with_exact_crop_in_training": 0,
+      "matched_test_pairs_affected": 0,
+      "test_rows_remaining_after_excluding_entire_affected_pairs": 200,
+      "distinct_test_crops": 200
+    },
+    "32": {
+      "test_rows_with_exact_crop_in_training": 0,
+      "matched_test_pairs_affected": 0,
+      "test_rows_remaining_after_excluding_entire_affected_pairs": 200,
+      "distinct_test_crops": 200
+    },
+    "100": {
+      "test_rows_with_exact_crop_in_training": 0,
+      "matched_test_pairs_affected": 0,
+      "test_rows_remaining_after_excluding_entire_affected_pairs": 200,
+      "distinct_test_crops": 200
+    }
+  },
+  "model": {
+    "model_id": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+    "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+    "reference_repository_revision": "0060a6d8079b6a040fc55d505e15972a327b70a6",
+    "weights_sha256": "1ab95562b7ee254d4fcbb559585550c3fed11177b82f813816ca5404493cd2f0",
+    "config_sha256": {
+      "config.json": "8e2b4f516c0f991e232d1fbe2dcdd48b5174fc9355c63ff61d02338c68ef1d25",
+      "tokenizer_config.json": "54b8a214423d01e4cf90fe5751d03d2a7117b4f7286b5727d9ee60fdd0bb7c8a",
+      "special_tokens_map.json": "5a7f632604e110003e8003e3b2eada8740c0069f98e13728be4b883c520cc71d"
+    },
+    "code_sha256": {
+      "configuration_caduceus.py": "f6d9785a13b3f62eef8d0911954d69cf2e60ac26e83ddc3975f8710c7d6864f9",
+      "modeling_caduceus.py": "9c79343c590721395af3d4323eb3992a2d01684e683f9f24db4acb9d9e56f655",
+      "modeling_rcps.py": "38e8e3dc8f7583a9fee9c2b69369db8bf4b340c8db92208dd02500bf53ac7da5",
+      "tokenization_caduceus.py": "a85b0ee68a4764a3e27c11910972dc5ffa737204aa298b1e9cc798c18228da7e"
+    }
+  },
+  "checkpoint_loading": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "frozen_parameters": 7725312,
+  "trainable_parameters": 0,
+  "layer_index_verification": {
+    "hook_verified": true,
+    "embedding_and_mixer_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "final_state_index": 16,
+    "sample_tensor_shape": [
+      32,
+      202,
+      256
+    ],
+    "dtype": "torch.float32",
+    "device": "cuda:0"
+  },
+  "no_special_tokens": true,
+  "gt_token_index_equals_radius": true,
+  "representation_orientation": "transcript 5-prime to 3-prime; one pass with no reverse-complement ensembling",
+  "versions": {
+    "torch": "2.2.0+cu118",
+    "cuda": "11.8",
+    "numpy": "1.26.4",
+    "scikit_learn": "1.5.2",
+    "transformers": "4.38.1"
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_memory": {
+    "peak_allocated_bytes": 375184896,
+    "peak_reserved_bytes": 597688320
+  },
+  "runtime": {
+    "one_hot_and_controls_seconds": 0.15981303800003843,
+    "model_load_seconds": 2.1661212080000496,
+    "radius_100": {
+      "extraction_seconds": 5.458054742999991,
+      "probe_seconds": 0.3276162430000227,
+      "forward_batches": 32,
+      "features_shape": [
+        17,
+        1000,
+        256
+      ]
+    },
+    "radius_4": {
+      "extraction_seconds": 1.3874988090000215,
+      "probe_seconds": 0.30204835600000024,
+      "forward_batches": 32,
+      "features_shape": [
+        17,
+        1000,
+        256
+      ]
+    },
+    "radius_8": {
+      "extraction_seconds": 1.393425288000003,
+      "probe_seconds": 0.2691735690000314,
+      "forward_batches": 32,
+      "features_shape": [
+        17,
+        1000,
+        256
+      ]
+    },
+    "radius_16": {
+      "extraction_seconds": 1.5065415309999821,
+      "probe_seconds": 0.23837877400001162,
+      "forward_batches": 32,
+      "features_shape": [
+        17,
+        1000,
+        256
+      ]
+    },
+    "radius_32": {
+      "extraction_seconds": 1.8388178370000219,
+      "probe_seconds": 0.25514374599998746,
+      "forward_batches": 32,
+      "features_shape": [
+        17,
+        1000,
+        256
+      ]
+    },
+    "bootstrap_seconds": 1.0936040150000395,
+    "wall_seconds": 16.90172833099996
+  },
+  "absolute_differences_vs_checkpoint": {
+    "one_hot": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer0": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer1": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer2": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer3": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer4": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer5": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer6": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer7": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer8": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer9": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer10": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer11": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer12": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer13": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer14": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer15": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    },
+    "layer16": {
+      "accuracy": 0.0,
+      "auroc": 0.0,
+      "average_precision": 0.0
+    }
+  }
+}

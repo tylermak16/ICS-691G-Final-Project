@@ -77,7 +77,8 @@ class Intron:
         return self.start if self.strand == "+" else self.end - 1
 
 
-def read_annotation(path, chr_length):
+def read_annotation(path, chr_length, chrom=None):
+    prefixes = CHR21_GTF_PREFIXES if chrom is None else (chrom.encode() + b"\t",)
     transcripts = defaultdict(set)
     header = []
     counts = Counter()
@@ -90,7 +91,7 @@ def read_annotation(path, chr_length):
             if not line.strip():
                 continue
             counts["records"] += 1
-            if not line.startswith(CHR21_GTF_PREFIXES):
+            if not line.startswith(prefixes):
                 continue
             fields = line.decode().rstrip("\r\n").split("\t")
             if len(fields) != 9:
@@ -308,7 +309,8 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def validate(rows, chromosome, introns, flank):
+def validate(rows, chromosome, introns, flank, *, chrom="chr21", partition=None):
+    splits = (partition,) if partition else ("train", "test")
     transcript_introns = set(introns)
     donor_sites = {(intron.donor, intron.strand) for intron in transcript_introns}
     pairs = defaultdict(list)
@@ -320,8 +322,8 @@ def validate(rows, chromosome, introns, flank):
         strand, split, label = row["strand"], row["split"], row["label"]
         position = int(row["position_0based"])
         sequence = row["sequence"]
-        require(row["chromosome"] == "chr21" and strand in {"+", "-"}, f"Invalid coordinate {identifier}")
-        require(label in {"0", "1"} and split in {"train", "test"}, f"Invalid label or split {identifier}")
+        require(row["chromosome"] == chrom and strand in {"+", "-"}, f"Invalid coordinate {identifier}")
+        require(label in {"0", "1"} and split in splits, f"Invalid label or split {identifier}")
         require(len(sequence) == 2 * flank + 2 and set(sequence) <= DNA, f"Invalid sequence {identifier}")
         require(sequence[flank:flank + 2] == "GT", f"Central motif is not GT in {identifier}")
         assert_position = (position, strand)
@@ -353,6 +355,11 @@ def validate(rows, chromosome, introns, flank):
     for pair, members in pairs.items():
         require(sorted(item[0] for item in members) == ["0", "1"], f"Unbalanced pair {pair}")
         require(members[0][1:] == members[1][1:], f"Mismatched intron or split for {pair}")
+    # A held-out chromosome is validated as one partition before merging.
+    if partition:
+        counts = Counter(row["label"] for row in rows)
+        require(counts["1"] == counts["0"] > 0, "Invalid chromosome balance")
+        return {"pairs": len(pairs), "genes": len(genes)}
     ends = {"train": -1, "test": -1}
     for start, end, split, identifier in sorted(windows):
         other = "test" if split == "train" else "train"

@@ -1,0 +1,31 @@
+{
+  "train": {
+    "rows": 120000,
+    "genes": 18711,
+    "groups": 17966,
+    "bed_overlap": 89808,
+    "bed_contained": 89794
+  },
+  "validation": {
+    "rows": 20000,
+    "genes": 3323,
+    "groups": 3202,
+    "bed_overlap": 17680,
+    "bed_contained": 17679
+  },
+  "test": {
+    "rows": 60000,
+    "genes": 9326,
+    "groups": 9024,
+    "bed_overlap": 53369,
+    "bed_contained": 53366
+  },
+  "test_crop_matches_train": {
+    "4": 52901,
+    "8": 2479,
+    "16": 557,
+    "32": 88,
+    "100": 0
+  },
+  "same_core_pairs": 2080
+}

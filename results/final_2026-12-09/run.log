@@ -1,0 +1,7 @@
+Fitted all baseline contexts and both shortcut controls.
+Radius 100: 17 probes in 5.79 s.
+Radius 4: 17 probes in 1.69 s.
+Radius 8: 17 probes in 1.66 s.
+Radius 16: 17 probes in 1.74 s.
+Radius 32: 17 probes in 2.09 s.
+Wrote 93 configurations with paired intervals over 54 held-out groups.
